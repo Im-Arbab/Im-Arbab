@@ -20,7 +20,6 @@ Frontend-focused developer building delightful, accessible web apps.
 - 💬 Ask me about JavaScript, UI design, and performance  
 - 📫 arbabahmadkhan9@gmail.com
 
----
 
 ## Featured projects
 
