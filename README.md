@@ -31,7 +31,7 @@ Frontend-focused developer building delightful, accessible web apps.
     <img src="./prologo/logoo.png" alt="Square-Assets" width="320" style="border-radius:10px; margin-right:12px"/>
   </a>
   <a href="https://github.com/Im-Arbab/khaas-collection" title="khaas-collection">
-    <img src="./prologo/khaas-logo.png" alt="Khaas Collection" width="320" style="border-radius:10px; margin-right:12px"/>
+    <img src="./prologo/anjali.avif" alt="Anjali Design Studio" width="320" style="border-radius:10px; margin-right:12px"/>
   </a>
   <a href="https://github.com/Im-Arbab/LicenTrix" title="LicenTrix">
     <img src="./assets/licentrix.png" alt="LicenTrix" width="320" style="border-radius:10px"/>
