@@ -1,6 +1,4 @@
 #  👋 Hi, I’m Arbab Ahmad Khan — Im-Arbab
-
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Web+Application+Builder;MERN+Stack+Specialist;JavaScript+Enthusiast" alt="Typing Animation" />
 </div>
@@ -18,9 +16,7 @@ Frontend-focused developer building delightful, accessible web apps.
 - 💬 Ask me about JavaScript, UI design, and performance  
 - 📫 arbabahmadkhan9@gmail.com
 
-
 ## Featured projects
-
 <p>
   <a href="https://github.com/Im-Arbab/lappyshop" title="LappyShop">
     <img src="./prologo/lappy.jpeg" alt="LappyShop" width="320" style="border-radius:10px; margin-right:12px"/>
