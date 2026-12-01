@@ -5,8 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Web+Application+Builder;MERN+Stack+Specialist;JavaScript+Enthusiast" alt="Typing Animation" />
 </div>
 
-
-
 <p align="left">
   <img src="./prologo/" alt="Arbab Khan" width="150" style="border-radius:50%; border:8px solid #0b1220; box-shadow:0 8px 30px rgba(0,0,0,0.6)"/>
 </p>
