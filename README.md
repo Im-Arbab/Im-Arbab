@@ -62,8 +62,6 @@ Frontend-focused developer building delightful, accessible web apps.
 
 
 ---
-
-
 ---
 
 ## 🚀 About Me
