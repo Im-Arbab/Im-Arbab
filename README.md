@@ -59,11 +59,6 @@ Frontend-focused developer building delightful, accessible web apps.
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </div>
-
-
----
----
-
 ## 🚀 About Me
 
 I'm a passionate **Full Stack Developer** crafting modern, scalable web applications with clean code and creative solutions. I specialize in MERN stack development and thrive on turning ideas into reality through technology! 💻✨
