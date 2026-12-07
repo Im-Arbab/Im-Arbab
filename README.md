@@ -37,7 +37,6 @@ Frontend-focused developer building delightful, accessible web apps.
 - LinkedIn: https://www.linkedin.com/in/arbab-ahmad-khan
 
 ---
-
 ## Tech & Tools
 
 <p>
