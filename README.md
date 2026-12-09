@@ -15,7 +15,6 @@ Frontend-focused developer building delightful, accessible web apps.
 - 🌱 Learning: advanced React patterns & MERN stack  
 - 💬 Ask me about JavaScript, UI design, and performance  
 - 📫 arbabahmadkhan9@gmail.com
-
 ## Featured projects
 <p>
   <a href="https://github.com/Im-Arbab/lappyshop" title="LappyShop">
