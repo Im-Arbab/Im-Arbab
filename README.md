@@ -1,4 +1,4 @@
-#  👋 Hi, I’m Arbab Ahmad Khan — Im-Arbab
+👋 Hi, I’m Arbab Ahmad Khan — Im-Arbab
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Web+Application+Builder;MERN+Stack+Specialist;JavaScript+Enthusiast" alt="Typing Animation" />
 </div>
